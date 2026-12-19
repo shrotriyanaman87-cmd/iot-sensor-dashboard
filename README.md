@@ -19,3 +19,8 @@ A real-time IoT monitoring dashboard built with **Python (Flask)** and **Chart.j
 1. Install Flask:
    ```bash
    pip install flask
+   
+Start the server : python app.py
+
+Open http://127.0.0.1:5000 in your browser.
+
